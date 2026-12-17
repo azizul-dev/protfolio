@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 const experience = [
   {
-    role: "Software Engineer Intern",
+    role: "Software Engineer",
     company: "Robo Tech Valley",
     companyUrl: "https://robotechvalley.com/",
     location: "Dhaka, Bangladesh",

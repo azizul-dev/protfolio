@@ -110,7 +110,7 @@ const Hero = () => {
           <motion.div variants={itemVariants} className="pt-12">
             <div className="flex flex-wrap gap-3 justify-center md:justify-start">
               <div className="px-5 py-2.5 rounded-full bg-surface-variant/30 backdrop-blur-md border border-primary/20 text-[9px] font-bold uppercase tracking-widest text-primary">
-               Software Engineer Intern @ Robo Tech Valley
+               Software Engineer @ Robo Tech Valley
               </div>
               <div className="px-5 py-2.5 rounded-full bg-surface-variant/30 backdrop-blur-md border border-primary/20 text-[9px] font-bold uppercase tracking-widest text-primary">
                 🚀 Open to Work
