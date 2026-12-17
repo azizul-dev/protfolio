@@ -34,7 +34,7 @@ const Navbar = () => {
     };
 
     const observer = new IntersectionObserver(observerCallback, observerOptions);
-    const sections = ['home', 'about', 'skills', 'projects', 'services', 'contact'];
+    const sections = ['home', 'about', 'experience', 'skills', 'projects', 'services', 'contact'];
     sections.forEach((id) => {
       const element = document.getElementById(id);
       if (element) observer.observe(element);
@@ -46,6 +46,7 @@ const Navbar = () => {
   const navLinks = [
     { label: "Home", href: "/#home", id: "home", icon: "home", color: "text-yellow-400" },
     { label: "About", href: "/#about", id: "about", icon: "person", color: "text-emerald-400" },
+    { label: "Experience", href: "/#experience", id: "experience", icon: "work", color: "text-violet-400" },
     { label: "Tech Stack", href: "/#skills", id: "skills", icon: "settings", color: "text-cyan-400" },
     { label: "Projects", href: "/#projects", id: "projects", icon: "grid_view", color: "text-orange-400" },
     { label: "Contact", href: "/#contact", id: "contact", icon: "send", color: "text-pink-400" },

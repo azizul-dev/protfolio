@@ -13,9 +13,9 @@ const ORBITS_DATA = [
     skills: [
       { name: "React", icon: "react" },
       { name: "Next.js", icon: "nextdotjs" },
-      { name: "Tailwind", icon: "tailwindcss" },
       { name: "Node.js", icon: "nodedotjs" },
-      { name: "Figma", icon: "figma" },
+      { name: "Express", icon: "express" },
+      { name: "MongoDB", icon: "mongodb" },
     ],
   },
   {
@@ -26,10 +26,10 @@ const ORBITS_DATA = [
     skills: [
       { name: "JS", icon: "javascript" },
       { name: "TS", icon: "typescript" },
-      { name: "HTML5", icon: "html5" },
-      { name: "CSS3", icon: "css3" },
-      { name: "GitHub", icon: "github" },
-      { name: "Illustrator", icon: "adobeillustrator" },
+      { name: "Tailwind", icon: "tailwindcss" },
+      { name: "NestJS", icon: "nestjs" },
+      { name: "PostgreSQL", icon: "postgresql" },
+      { name: "Prisma", icon: "prisma" },
     ],
   },
   {
@@ -38,11 +38,12 @@ const ORBITS_DATA = [
     speed: 0.002,
     color: "#86efac",
     skills: [
-      { name: "Photoshop", icon: "adobephotoshop" },
-      { name: "Docker", icon: "docker" },
-      { name: "MongoDB", icon: "mongodb" },
-      { name: "GraphQL", icon: "graphql" },
+      { name: "React Native", icon: "expo" },
+      { name: "Firebase", icon: "firebase" },
+      { name: "MySQL", icon: "mysql" },
+      { name: "GitHub", icon: "github" },
       { name: "Vercel", icon: "vercel" },
+      { name: "Linux", icon: "linux" },
     ],
   },
 ];

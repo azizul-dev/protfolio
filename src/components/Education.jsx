@@ -6,11 +6,11 @@ import BorderTrace from './animation/BorderTrace';
 const Education = () => {
   const education = [
     {
-      degree: "Diploma in Engineering",
-      subject: "Computer Technology",
+      degree: "Diploma in Computer Science & Technology",
+      subject: "Computer Science & Technology",
       institution: "Satkhira Polytechnic Institute",
-      status: "Currently in 7th Semester",
-      year: "Ongoing",
+      status: "Final exams completed, result awaited",
+      year: "Completed",
       icon: "engineering",
     },
     {
@@ -20,6 +20,22 @@ const Education = () => {
       status: "Passed",
       year: "Completed",
       icon: "school",
+    },
+    {
+      degree: "Complete Web Development Course with Excellence",
+      subject: "Web Development",
+      institution: "Programming Hero",
+      status: "Certificate",
+      year: "July 2026",
+      icon: "workspace_premium",
+    },
+    {
+      degree: "BlackBelt — Web Developer",
+      subject: "Web Development",
+      institution: "Programming Hero",
+      status: "Certificate",
+      year: "August 2026",
+      icon: "military_tech",
     },
   ];
 
@@ -37,8 +53,8 @@ const Education = () => {
             >
               EDUCATION
             </motion.span>
-            <h2 className="text-editorial text-[28px] sm:text-[35px] md:text-[50px] text-on-surface mb-6">
-              Education <span className="text-primary italic">Journey</span>
+            <h2 className="text-editorial text-[22px] sm:text-[35px] md:text-[50px] text-on-surface mb-6 break-words">
+              Education &amp; <span className="text-primary italic">Certifications</span>
             </h2>
           </div>
         </div>

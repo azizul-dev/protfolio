@@ -14,8 +14,8 @@ const About = () => {
   }, []);
 
   const stats = [
-    { label: "Projects", value: "7+ Completed", icon: "code_blocks" },
-    { label: "Stack", value: "MERN + Next.js", icon: "rocket_launch" },
+    { label: "Teams Served", value: "220+ Registered", icon: "groups" },
+    { label: "Stack", value: "Next.js + Node.js", icon: "rocket_launch" },
     { label: "Status", value: "Open To Work", icon: "work" },
   ];
 
@@ -45,10 +45,12 @@ const About = () => {
               About <span className="text-primary italic">Me</span>
             </h2>
             <p className="text-muted text-lg">
-              I am a MERN Stack Developer specializing in full-stack web
-              applications with a passion for creating high-performance web
-              applications. My journey is defined by continuous learning and a
-              commitment to technical excellence.
+              Full Stack Developer with internship experience building and
+              deploying live web platforms and a mobile app. I built the
+              frontend and backend of company, competition and olympiad
+              websites, and published a robot controller app on Google Play.
+              I work with React, Next.js, TypeScript, Node.js, Express,
+              MongoDB, PostgreSQL and React Native.
             </p>
           </div>
         </div>

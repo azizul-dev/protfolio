@@ -21,8 +21,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: "Dev Portfolio | React.js Developer",
-  description: "I build high-performance web applications with a focus on clean code, technical mastery, and seamless user experiences.",
+  title: "Azizul Islam | Full Stack Developer",
+  description: "Full Stack Developer in Dhaka building web platforms and mobile apps with React, Next.js, TypeScript, Node.js, MongoDB, PostgreSQL and React Native.",
 };
 
 import { ThemeProvider } from "@/components/ThemeProvider";

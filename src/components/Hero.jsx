@@ -88,7 +88,7 @@ const Hero = () => {
             <span className="text-foreground uppercase tracking-tight text-primary">I &apos;AM</span>
             <span className="text-primary/30 font-light">|</span>
             <Typewriter 
-              words={["Full Stack Developer", "Creative UI Architect", "Problem Solver"]} 
+              words={["Full Stack Developer", "Software Engineer", "React Native Developer"]} 
               className="text-foreground"
               cursorClassName="text-primary ml-1"
             />
@@ -110,7 +110,7 @@ const Hero = () => {
           <motion.div variants={itemVariants} className="pt-12">
             <div className="flex flex-wrap gap-3 justify-center md:justify-start">
               <div className="px-5 py-2.5 rounded-full bg-surface-variant/30 backdrop-blur-md border border-primary/20 text-[9px] font-bold uppercase tracking-widest text-primary">
-               FULL STACK DEVELOPER
+               Software Engineer Intern @ Robo Tech Valley
               </div>
               <div className="px-5 py-2.5 rounded-full bg-surface-variant/30 backdrop-blur-md border border-primary/20 text-[9px] font-bold uppercase tracking-widest text-primary">
                 🚀 Open to Work
