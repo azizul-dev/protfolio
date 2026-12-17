@@ -58,7 +58,7 @@ const Navbar = () => {
     { label: "Stack", href: "/#skills", icon: "code", color: "text-blue-400", id: "skills" },
     { label: "Projects", href: "/#projects", icon: "grid", color: "text-pink-400", id: "projects" },
     { label: "Contact", href: "/#contact", icon: "phone", color: "text-orange-400", id: "contact" },
-    { label: "Resume", href: "https://drive.google.com/file/d/1fk2ldV7sHATEM5bmQt10Kzb98wl-DP6o/view?usp=sharing", icon: "file", color: "text-purple-400", id: "resume" },
+    { label: "Resume", href: "/Azizul_Islam_Resume.pdf", icon: "file", color: "text-purple-400", id: "resume" },
   ];
 
   return (
